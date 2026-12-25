@@ -36,8 +36,8 @@
     - [*] Nickels ($0.05)
     - [*] Pennies ($0.01)
   - [*] Calculate total money inserted
-- [*] Implement transaction verification
-  - [*] Check if inserted amount meets drink price
+- Implement transaction verification
+  - Check if inserted amount meets drink price
   - Handle insufficient funds
     - Display error message
     - Refund money
